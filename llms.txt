@@ -1,0 +1,21 @@
+# Taiyo Asano
+
+> I'm Taiyo Asano, a Ukrainian developer and creator. I build Discord bots with web panels, websites end to end, Unity games and 3D in Blender, and carry a project from the first idea to a production deploy. Most of my time now goes to TANO, a free Discord bot with its own control panel. The site is in Ukrainian and English. My company site, SPBT, lists what can be ordered.
+
+## Projects
+
+- [TANO](https://taiyo.is-a.dev/tano/): my Discord bot that grew into an ecosystem (AI, music, moderation, tickets, levels, private voice rooms, a message builder and a web panel). Case study in Ukrainian. The bot itself: https://tano.pp.ua/
+- [SPBT_DB](https://github.com/DanyloKob/SPBT_DB): an open-source embedded database for Node.js that I wrote for TANO to replace its JSON files (indexes, TTL, a scheduler, vector search).
+- [Physics and Technology Lyceum site](https://taiyo.is-a.dev/en/ftl/): a before-and-after case study. The lyceum in Ivano-Frankivsk (ftl.if.ua) moved from Joomla 2.5 to a custom PHP system with its own panel and block builder; it is live.
+- [Interactive decks](https://taiyo.is-a.dev/decks/): talks as one self-contained HTML file that works offline; the example is "Play, Emotions & AI" for UATEFL Lviv 2026. Case page in Ukrainian.
+- [SPBT company site](https://spbt.pp.ua/), this portfolio, and a [class app](https://github.com/DanyloKob/class-group-site): websites I built and still run.
+
+## Pages
+
+- [Portfolio, Ukrainian](https://taiyo.is-a.dev/)
+- [Portfolio, English](https://taiyo.is-a.dev/en/)
+
+## Contact
+
+- [Discord](https://discord.com/invite/b8QpW8W6fR) and [Telegram](https://t.me/iamtaiyo); the email address is in the contact section of the site.
+- What can be ordered, and how: [SPBT](https://spbt.pp.ua/en/).
