@@ -5,38 +5,42 @@
     <loc>https://taiyo.is-a.dev/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://taiyo.is-a.dev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://taiyo.is-a.dev/en/"/>
-    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taiyo.is-a.dev/"/>
+    <lastmod>2026-11-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://taiyo.is-a.dev/en/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://taiyo.is-a.dev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://taiyo.is-a.dev/en/"/>
-    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taiyo.is-a.dev/"/>
+    <lastmod>2026-11-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://taiyo.is-a.dev/tano/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://taiyo.is-a.dev/ftl/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://taiyo.is-a.dev/ftl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://taiyo.is-a.dev/en/ftl/"/>
-    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taiyo.is-a.dev/ftl/"/>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://taiyo.is-a.dev/en/ftl/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://taiyo.is-a.dev/ftl/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://taiyo.is-a.dev/en/ftl/"/>
-    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taiyo.is-a.dev/ftl/"/>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://taiyo.is-a.dev/decks/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
